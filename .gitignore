@@ -1,9 +1,14 @@
-0_ORG/
-1 - ORG/
 *.class
 *.jar
-*.zip
-*.exe
-protoc
-protoc-gen-grpc-java*
-REPO-SHA256.txt
+*.war
+*.ear
+*.log
+log.txt
+target/
+build/
+out/
+bin/
+.idea/
+.vscode/
+*.iml
+.DS_Store
